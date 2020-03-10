@@ -21,5 +21,5 @@ For an example, see /dashboard/python_server/polls/modelExecution.py method mode
 ## Send data from your server to the html page
 Look in /dashboard/python_server/polls/views.py
 
-You can look at pretty much any method.  Essentially, you use the `render` function to specify the HTML page to render, along with the data to provide to it.  For example, `render(request, 'polls/register_success.html', context)` will send the contents of the `context` variable to the django html template, where you can access the data directly.
+You can look at pretty much any method.  Essentially, you use the `render` function to specify the HTML page to render, along with the data to provide to it.  For example, `render(request, 'polls/register_success.html', context)` will send the contents of the `context` variable to the django html template /dashboard/python_server/polls/templates/polls/register_success.html, where you can access the data directly.
 
