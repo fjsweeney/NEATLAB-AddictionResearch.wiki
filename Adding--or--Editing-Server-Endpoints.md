@@ -17,3 +17,9 @@ Other then that, this is pretty much just a normal HTML `form`.  The important p
 Each `input` element within the form has a `name` attribute.  Once the form is submitted, you can access these values from within your python method by referencing `request.POST['nameOfYourInput']`.  **MAKE SURE YOU SANITIZE USER INPUT BEFORE USING IT IN YOUR LOGIC!!** :)
 
 For an example, see /dashboard/python_server/polls/modelExecution.py method modelExecutionPOST in order to see how the endpoint method handles the data that was submitted by the above form.
+
+## Send data from your server to the html page
+Look in /dashboard/python_server/polls/views.py
+
+You can look at pretty much any method.  Essentially, you use the `render` function to specify the HTML page to render, along with the data to provide to it.  For example, `render(request, 'polls/register_success.html', context)` will send the contents of the `context` variable to the django html template, where you can access the data directly.
+
