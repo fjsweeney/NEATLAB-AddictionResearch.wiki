@@ -6,7 +6,7 @@ The main dashboard files are located in the dashboard/python_server/polls.  In o
 **Static files** (images, .js): /dashboard/python_server/polls/static/polls
 
 **URL endpoints & routing**: /dashboard/python_server/polls/urls.py
-Learn more about creating & editing endpoints on the server [here](Adding---Editing-Server-Endpoints)!
+Learn more about creating & editing endpoints on the server [here](Adding--or--Editing-Server-Endpoints)!
 
 **Database model definitions**: /dashboard/python_server/polls/models.py
 You can learn about model definitions directly from the django docs [here](https://docs.djangoproject.com/en/3.0/topics/db/models/)!
