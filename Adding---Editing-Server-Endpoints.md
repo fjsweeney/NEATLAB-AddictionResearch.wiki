@@ -6,3 +6,12 @@ Look in /dashboard/python_server/polls/urls.py.
 This is the main entry point into our routing system.  You will see a `urlpatterns` dictionary which contains numerous calls to the `path` function.  These are our endpoints.  `path` accepts 3 parameters that we need to worry about: the public url, the method to call when that url is hit, and a "name" that we can use to reference this endpoint easily throughout our django app.
 
 In order to make a new endpoint, simply add a new call to `path` with your desired parameters.
+
+## Send data from your html page to the endpoint
+Look in /dashboard/python_server/polls/templates/polls/modelExecution/index.html
+
+First off, the first thing you'll probably notice is that this isn't a normal html file.  You would be correct - they are actually [django templates](https://docs.djangoproject.com/en/3.0/ref/templates/language/).
+
+Other then that, this is pretty much just a normal HTML `form`.  The important parts here are the `action` and `method` attributes.  The `action` can just point to the `name` of an endpoint (in urls.py).  If you are submitting a form, POST is the normal http request type to use, so specify that.  **NOTE**: You must include the `{% csrf_token %}` in the `form` body in order for the server to accept the request.
+
+Each `input` element within the form has a `name` attribute.  Once the form is submitted, you can access these values from within your python method by referencing `request.POST['nameOfYourInput']`.  **MAKE SURE YOU SANITIZE USER INPUT BEFORE USING IT IN YOUR LOGIC!!** :)
